@@ -1,0 +1,21 @@
+{
+  "name": "solana-pool-compare",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "test:e2e": "playwright test",
+    "check:live": "node --env-file-if-exists=.env scripts/live-check.mjs",
+    "check:coingecko": "node --env-file-if-exists=.env scripts/live-check.mjs --coingecko",
+    "capture:demo": "node --env-file-if-exists=.env scripts/live-check.mjs --media",
+    "reproduce:case": "node scripts/reproduce-case.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}

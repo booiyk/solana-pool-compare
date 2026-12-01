@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: solana-pool-compare
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATA_PROVIDER
+        value: geckoterminal
