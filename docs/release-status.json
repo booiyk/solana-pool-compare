@@ -1,6 +1,10 @@
 {
   "version": "0.2.0",
-  "repository": null,
+  "repository": {
+    "url": "https://github.com/booiyk/solana-pool-compare",
+    "visibility": "PUBLIC",
+    "pushed": true
+  },
   "publicDemo": null,
   "authenticatedCoinGeckoValidated": false,
   "geckoTerminalLiveCaseValidated": true,

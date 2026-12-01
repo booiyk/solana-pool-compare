@@ -21,7 +21,7 @@ Use `docs/release-status.json` for confirmed publication/deployment state. A con
 
 - [ ] Authenticated live CoinGecko check passes on the intended plan.
 - [ ] Public demo loads, including upstream calls and export.
-- [ ] Public repository is readable and contains no credentials.
+- [x] Public repository published; source/artifact credential-pattern check completed.
 - [ ] Final reviewed video is uploaded and viewable without account restrictions.
 - [ ] Case study and video correspond to the configured provider and make no unsupported claims.
 - [ ] Submit through the owner's Superteam account.
