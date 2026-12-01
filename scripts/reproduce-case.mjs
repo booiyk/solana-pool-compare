@@ -2,6 +2,7 @@ import {readFile,writeFile} from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import {commonSeries,sampleAnalysis,buildBrief} from '../analytics.mjs';
 const snapshot=JSON.parse(await readFile(new URL('../artifacts/live-snapshot.json',import.meta.url),'utf8'));
+if(snapshot.provenance){const p=snapshot.provenance;const addresses=p.candidates.pools.filter(pool=>pool.liquidity>0&&pool.volume>0).slice(0,3).map(pool=>pool.address);assert.deepEqual(addresses,p.selectedAddresses);assert.deepEqual(addresses,snapshot.pools.map(pool=>pool.address));}
 const analysis=sampleAnalysis(snapshot.pools,snapshot.token);assert.ok(analysis.comparable);
 const comparison=commonSeries(snapshot.pools.map(p=>snapshot.histories[p.address].candles));
 const expected=snapshot.comparison;

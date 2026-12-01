@@ -27,10 +27,10 @@ Open http://127.0.0.1:3100. Search a token symbol, then click **Study … across
 
 - Contract-based study with provider-ranked pool candidates; first page and selected-sample limitations disclosed.
 - USD pool reserves, rolling 24h volume, turnover, and base-token transaction counts.
-- Selected-sample volume share, reserve share, and their difference in percentage points.
+- Selected-sample volume share, reserve share, and their difference in percentage points. Candidate-count coverage is disclosed; same-cohort refreshes show the gap change versus the previous observation in the current session. Two observations do not establish a persistent trend.
 - Correct selected-token prices for base- and quote-side pools. Base-token 24h change is never relabeled as quote-token change.
 - Shared-timestamp hourly price comparison, with missing history disclosed.
-- Refresh bypasses the local response cache for **both** metrics and candles. Explicit refresh commits only a complete result; failed refresh retains the previous comparison and timestamps. On initial load, unavailable OHLCV is disclosed while real snapshot analytics remain usable.
+- Refresh bypasses the local response cache for **both** metrics and candles. Explicit refresh commits only a complete result; failed refresh or selection change retains the previous valid comparison and timestamps. On initial load, unavailable OHLCV is disclosed while real snapshot analytics remain usable.
 - Markdown export with exact metrics, contract/pool addresses, source links, retrieval times and limitations.
 - [Real-data case study](docs/case-study.md), [archived source snapshot](artifacts/live-snapshot.json), and [sample brief](artifacts/sample-brief.md).
 
@@ -99,7 +99,7 @@ npm run capture:demo
 
 Unit and server tests use explicit fixtures and injected providers: no API key or external requests required. Browser regression tests mock API responses so refresh failures and token collisions are reproducible. `check:live` is separate and makes external requests; it writes real-data evidence. `reproduce:case` recomputes the archived study offline. `capture:demo` captures current real-data UI screenshots and a development walkthrough. API limits can make live checks wait or fail; no synthetic data is substituted.
 
-The [31-second development preview video](artifacts/walkthrough-preview.mp4) is `artifacts/walkthrough-preview.mp4` (or `.webm` before conversion), deliberately labeled a development walkthrough. It must be reviewed and re-recorded after authenticated CoinGecko validation before being called the final submission video.
+The [33-second development preview video](artifacts/walkthrough-preview.mp4) is `artifacts/walkthrough-preview.mp4` (or `.webm` before conversion), deliberately labeled a development walkthrough. The current recording uses authenticated CoinGecko. Review it and record the deployed demo before calling it the final submission video.
 
 ## Deploy
 

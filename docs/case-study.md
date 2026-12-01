@@ -1,6 +1,6 @@
 # Case study: one token, several Solana pools
 
-Captured 2026-12-01T20:30:06.305Z. Source: CoinGecko Pro API.
+Captured 2026-12-01T20:41:55.406Z. Source: CoinGecko Pro API.
 
 Discovery query: BONK. The provider labels the token Bonk; identity throughout this study is the exact contract `DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263`. The label is not an authenticity or safety endorsement.
 
@@ -8,7 +8,7 @@ Selection: first 3 pools on the provider-ranked first page with positive volume 
 
 # Solana Pool Compare — Research brief
 
-Exported: 2026-12-01T20:30:06.305Z
+Exported: 2026-12-01T20:41:59.287Z
 Source: CoinGecko Pro API
 Network: Solana · Currency: USD · Token contract: DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263
 
@@ -16,9 +16,9 @@ Network: Solana · Currency: USD · Token contract: DezXAZ8z7PnrnRJjz3wXBoRgixCa
 
 | Pool / address | DEX | Reserves USD | Volume 24h USD | Turnover |
 |---|---|---:|---:|---:|
-| Bonk / USDC / 31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777 | Meteora | 197578.9756 | 334428.241027392 | 1.6926307063381292 |
-| Bonk / SOL / 5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9 | Orca | 216916.4634 | 279880.280044738 | 1.29026757885422 |
-| Bonk / USDC / 5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J | ZeroFi | 65185.1732 | 16730.2459794941 | 0.25665722982989786 |
+| Bonk / USDC / 31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777 | Meteora | 197601.2336 | 331684.008998435 | 1.678552319515656 |
+| Bonk / SOL / 5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9 | Orca | 217102.6387 | 279653.993070411 | 1.2881188121202276 |
+| Bonk / USDC / 5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J | ZeroFi | 65167.4478 | 16730.2459794941 | 0.25672704002218266 |
 
 ## Sample shares
 
@@ -26,16 +26,16 @@ Shares apply only to these selected pools. Whole-pool reserves include both asse
 
 | Pool / address | Volume share % | Reserve share % | Gap pp |
 |---|---:|---:|---:|
-| Bonk / USDC / 31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777 | 52.99646527105253 | 41.18969384520811 | 11.806771425844417 |
-| Bonk / SOL / 5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9 | 44.35231156279208 | 45.2210195457218 | -0.8687079829297204 |
-| Bonk / USDC / 5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J | 2.6512231661554053 | 13.589286609070083 | -10.938063442914677 |
+| Bonk / USDC / 31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777 | 52.810185840330284 | 41.17796278361083 | 11.632223056719454 |
+| Bonk / SOL / 5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9 | 44.526051737117434 | 45.241844971013926 | -0.7157932338964912 |
+| Bonk / USDC / 5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J | 2.6637624225522756 | 13.580192245375239 | -10.916429822822963 |
 
 ## Observations
 
-- Bonk / USDC (Meteora): USD 334,428.24 rolling 24h pool volume / USD 197,578.98 current pool reserves = 1.69× turnover.
-- Bonk / SOL (Orca): USD 279,880.28 rolling 24h pool volume / USD 216,916.46 current pool reserves = 1.29× turnover.
-- Bonk / USDC (ZeroFi): USD 16,730.25 rolling 24h pool volume / USD 65,185.17 current pool reserves = 0.26× turnover.
-- Within these 3 selected pools, Bonk / USDC (Meteora) accounts for 53.00% of reported 24h volume and 41.19% of current reserves: a +11.81 percentage-point gap. This describes reported activity relative to current reserves, not execution quality or organic demand.
+- Bonk / USDC (Meteora): USD 331,684.01 rolling 24h pool volume / USD 197,601.23 current pool reserves = 1.68× turnover.
+- Bonk / SOL (Orca): USD 279,653.99 rolling 24h pool volume / USD 217,102.64 current pool reserves = 1.29× turnover.
+- Bonk / USDC (ZeroFi): USD 16,730.25 rolling 24h pool volume / USD 65,167.45 current pool reserves = 0.26× turnover.
+- Within these 3 selected pools, Bonk / USDC (Meteora) accounts for 52.81% of reported 24h volume and 41.18% of current reserves: a +11.63 percentage-point gap. This describes reported activity relative to current reserves, not execution quality or organic demand.
 
 ## Price chart window
 
@@ -43,9 +43,9 @@ Shares apply only to these selected pools. Whole-pool reserves include both asse
 
 ## Sources and retrieval times
 
-- Bonk / USDC (31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777); token side base: https://www.geckoterminal.com/solana/pools/31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777 — snapshot 2026-12-01T20:30:05.282Z; OHLCV 2026-12-01T20:30:05.819Z
-- Bonk / SOL (5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9); token side base: https://www.geckoterminal.com/solana/pools/5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9 — snapshot 2026-12-01T20:30:05.282Z; OHLCV 2026-12-01T20:30:05.901Z
-- Bonk / USDC (5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J); token side base: https://www.geckoterminal.com/solana/pools/5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J — snapshot 2026-12-01T20:30:05.282Z; OHLCV 2026-12-01T20:30:06.305Z
+- Bonk / USDC (31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777); token side base: https://www.geckoterminal.com/solana/pools/31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777 — snapshot 2026-12-01T20:41:54.573Z; OHLCV 2026-12-01T20:41:55.406Z
+- Bonk / SOL (5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9); token side base: https://www.geckoterminal.com/solana/pools/5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9 — snapshot 2026-12-01T20:41:54.608Z; OHLCV 2026-12-01T20:41:55.159Z
+- Bonk / USDC (5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J); token side base: https://www.geckoterminal.com/solana/pools/5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J — snapshot 2026-12-01T20:41:54.573Z; OHLCV 2026-12-01T20:41:55.218Z
 
 ## Methodology and limitations
 

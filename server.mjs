@@ -7,7 +7,7 @@ const addressPattern=/^[1-9A-HJ-NP-Za-km-z]{32,44}$/;
 const files={'/':['public/index.html','text/html; charset=utf-8'],'/app.js':['public/app.js','text/javascript; charset=utf-8'],'/style.css':['public/style.css','text/css; charset=utf-8'],'/analytics.mjs':['analytics.mjs','text/javascript; charset=utf-8']};
 export function createApp({client=createProvider({provider:process.env.DATA_PROVIDER||'geckoterminal',key:process.env.COINGECKO_API_KEY||''}),now=Date.now}={}) {
   const clients=new Map(),poolSnapshots=new Map();
-  const remember=(pools,r)=>{for(const pool of pools){if(poolSnapshots.size>=150)poolSnapshots.delete(poolSnapshots.keys().next().value);poolSnapshots.set(pool.address,{pool,fetchedAt:r.fetchedAt,expires:now()+60000});}return pools;};
+  const remember=(pools,r)=>{for(const pool of pools){if(poolSnapshots.size>=150)poolSnapshots.delete(poolSnapshots.keys().next().value);poolSnapshots.set(pool.address,{pool,fetchedAt:r.fetchedAt,expires:r.expires??(Date.parse(r.fetchedAt)+60000)});}return pools;};
   return async(req,res)=>{
     const send=(status,body,type='application/json; charset=utf-8')=>{res.writeHead(status,{'Content-Type':type,'X-Content-Type-Options':'nosniff','Referrer-Policy':'strict-origin-when-cross-origin','Content-Security-Policy':"default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; frame-ancestors 'none'",'Cache-Control':'no-store',...(status===429?{'Retry-After':'60'}:{})});res.end(type.startsWith('application/json')?JSON.stringify(body):body);};
     try{
