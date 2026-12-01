@@ -7,3 +7,5 @@ test-results/
 artifacts/video-raw/
 artifacts/*.webm
 .vercel/
+.local-key-setup.mjs
+.env.local-setup.tmp

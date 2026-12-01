@@ -12,7 +12,7 @@
 
 ## Explicit limitations
 
-- **Authenticated CoinGecko integration is not live-validated**: the intended key/plan is absent. Demo and Pro routing/header behavior is tested with injected responses only. `npm run check:coingecko` fails clearly rather than inventing success.
+- **Authenticated CoinGecko integration is live-validated** after local key configuration: `check:coingecko` passed through coingecko-pro for discovery, three pool snapshots and 22 shared hourly observations. Updated case-study data is archived in `artifacts/live-snapshot.json`. The earlier preview video/screenshots still show the GeckoTerminal development source; a final recording and public deployment remain outstanding.
 - **Public hosting is not validated**: no Vercel, Render or Netlify deployment credentials/project link were available. Docker/Vercel/Render configurations are supplied.
 - **Docker image build not run**: CLI is installed but no Docker daemon is reachable.
 - Public GeckoTerminal requests returned 429 repeatedly; the case study eventually succeeded. Rate limiting is a real operational constraint.

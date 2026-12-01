@@ -19,7 +19,7 @@ Use `docs/release-status.json` for confirmed publication/deployment state. A con
 
 ## Before final submission
 
-- [ ] Authenticated live CoinGecko check passes on the intended plan.
+- [x] Authenticated live CoinGecko check passed with the configured key (coingecko-pro).
 - [ ] Public demo loads, including upstream calls and export.
 - [x] Public repository published; source/artifact credential-pattern check completed.
 - [ ] Final reviewed video is uploaded and viewable without account restrictions.

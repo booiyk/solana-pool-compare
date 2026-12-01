@@ -8,19 +8,19 @@
       "baseAddress": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
       "quoteSymbol": "USDC",
       "quoteAddress": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-      "basePrice": 0.0000021776088598927217,
+      "basePrice": 0.00000217760886,
       "quotePrice": 1.000881337994067,
-      "price": 0.0000021776088598927217,
-      "liquidity": 197436.969,
+      "price": 0.00000217760886,
+      "liquidity": 197578.9756,
       "volume": 334428.241027392,
-      "change24h": 4.411,
+      "change24h": 4.41,
       "buys": 2913,
       "sells": 2717,
-      "turnover": 1.6938481314884446,
+      "turnover": 1.6926307063381292,
       "tokenAddress": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
       "tokenSymbol": "Bonk",
       "tokenSide": "base",
-      "fetchedAt": "2026-12-01T20:12:06.050Z",
+      "fetchedAt": "2026-12-01T20:30:05.282Z",
       "cached": true
     },
     {
@@ -31,19 +31,19 @@
       "baseAddress": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
       "quoteSymbol": "SOL",
       "quoteAddress": "So11111111111111111111111111111111111111112",
-      "basePrice": 0.000002177986226956497,
-      "quotePrice": 73.62583963886465,
-      "price": 0.000002177986226956497,
-      "liquidity": 217002.313,
-      "volume": 278128.331298444,
-      "change24h": 4.901,
-      "buys": 6104,
-      "sells": 5980,
-      "turnover": 1.2816837178064735,
+      "basePrice": 0.000002172815512,
+      "quotePrice": 73.55937044404901,
+      "price": 0.000002172815512,
+      "liquidity": 216916.4634,
+      "volume": 279880.280044738,
+      "change24h": 4.27,
+      "buys": 6112,
+      "sells": 5981,
+      "turnover": 1.29026757885422,
       "tokenAddress": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
       "tokenSymbol": "Bonk",
       "tokenSide": "base",
-      "fetchedAt": "2026-12-01T20:12:06.092Z",
+      "fetchedAt": "2026-12-01T20:30:05.282Z",
       "cached": true
     },
     {
@@ -54,19 +54,19 @@
       "baseAddress": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
       "quoteSymbol": "USDC",
       "quoteAddress": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-      "basePrice": 0.00000217704569392959,
+      "basePrice": 0.000002177045694,
       "quotePrice": 0.999464892553843,
-      "price": 0.00000217704569392959,
-      "liquidity": 65211.7613,
+      "price": 0.000002177045694,
+      "liquidity": 65185.1732,
       "volume": 16730.2459794941,
-      "change24h": 3.994,
+      "change24h": 3.99,
       "buys": 558,
       "sells": 781,
-      "turnover": 0.25655258569889444,
+      "turnover": 0.25665722982989786,
       "tokenAddress": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
       "tokenSymbol": "Bonk",
       "tokenSide": "base",
-      "fetchedAt": "2026-12-01T20:12:06.069Z",
+      "fetchedAt": "2026-12-01T20:30:05.282Z",
       "cached": true
     }
   ],
@@ -275,8 +275,8 @@
           "volume": 0.021389897713111648
         }
       ],
-      "fetchedAt": "2026-12-01T20:11:46.423Z",
-      "cached": true
+      "fetchedAt": "2026-12-01T20:30:05.819Z",
+      "cached": false
     },
     "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9": {
       "address": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
@@ -478,12 +478,12 @@
           "open": 0.0000021702995838295304,
           "high": 0.0000021842353764396755,
           "low": 0.000002164371399252762,
-          "close": 0.0000021778071012507547,
-          "volume": 744.6007636916975
+          "close": 0.0000021728155119958365,
+          "volume": 3382.616704534052
         }
       ],
-      "fetchedAt": "2026-12-01T20:11:46.569Z",
-      "cached": true
+      "fetchedAt": "2026-12-01T20:30:05.901Z",
+      "cached": false
     },
     "5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J": {
       "address": "5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J",
@@ -689,14 +689,14 @@
           "volume": 901.205021593945
         }
       ],
-      "fetchedAt": "2026-12-01T20:11:46.537Z",
-      "cached": true
+      "fetchedAt": "2026-12-01T20:30:06.305Z",
+      "cached": false
     }
   },
   "token": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
-  "source": "GeckoTerminal Public API",
-  "provider": "geckoterminal",
-  "refreshedAt": "2026-12-01T20:12:17.256Z",
+  "source": "CoinGecko Pro API",
+  "provider": "coingecko-pro",
+  "refreshedAt": "2026-12-01T20:30:06.305Z",
   "comparison": {
     "start": 1796068800,
     "end": 1796151600,
@@ -973,5 +973,5 @@
       ]
     ]
   },
-  "generatedAt": "2026-12-01T20:12:17.256Z"
+  "generatedAt": "2026-12-01T20:30:06.305Z"
 }

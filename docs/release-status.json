@@ -6,7 +6,7 @@
     "pushed": true
   },
   "publicDemo": null,
-  "authenticatedCoinGeckoValidated": false,
+  "authenticatedCoinGeckoValidated": true,
   "geckoTerminalLiveCaseValidated": true,
   "unitAndServerTests": 25,
   "browserRegressionTests": 3,
@@ -16,5 +16,11 @@
     "finalSubmissionVideo": false
   },
   "deploymentBlocker": "No hosting credentials or linked project available.",
-  "coinGeckoBlocker": "No CoinGecko API key configured."
+  "coinGeckoBlocker": null,
+  "authenticatedValidation": {
+    "provider": "coingecko-pro",
+    "validatedAt": "2026-12-01T20:30:06.305Z",
+    "pools": 3,
+    "sharedHourlyObservations": 22
+  }
 }
